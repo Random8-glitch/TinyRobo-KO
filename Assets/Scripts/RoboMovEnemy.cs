@@ -121,6 +121,21 @@ public class RoboMovEnemy : MonoBehaviour
 
     private bool evitandoTrampa;
 
+    [Header("Ruedas")]
+    [SerializeField] private Transform ruedaDelanteraIzquierda;
+    [SerializeField] private Transform ruedaDelanteraDerecha;
+    [SerializeField] private Transform ruedaTraseraIzquierda;
+    [SerializeField] private Transform ruedaTraseraDerecha;
+
+    [SerializeField, Min(0.01f)]
+    private float radioRueda = 0.35f;
+
+    [SerializeField]
+    private float multiplicadorGiroRueda = 1f;
+
+    [SerializeField]
+    private float sentidoGiroRueda = -1f;
+
     private void Start()
     {
         rb = GetComponent<Rigidbody>();
@@ -377,11 +392,13 @@ public class RoboMovEnemy : MonoBehaviour
                 Time.fixedDeltaTime;
         }
 
-        ordenAvance = true;
+        ordenAvance = delta.sqrMagnitude > 0.000001f;
 
         rb.MovePosition(
             rb.position + delta
         );
+
+        ActualizarGiroRuedas(delta);
     }
 
     // ================================
@@ -1046,5 +1063,36 @@ public class RoboMovEnemy : MonoBehaviour
             velocidadMinima,
             velocidadMaxima
         );
+    }
+
+    private void ActualizarGiroRuedas(Vector3 desplazamiento)
+    {
+        if (desplazamiento.sqrMagnitude < 0.000001f)
+            return;
+
+        float distanciaRecorrida = desplazamiento.magnitude;
+        float angulo = distanciaRecorrida /
+            Mathf.Max(radioRueda, 0.01f) *
+            Mathf.Rad2Deg *
+            multiplicadorGiroRueda *
+            sentidoGiroRueda;
+
+        Transform[] ruedas =
+        {
+            ruedaDelanteraIzquierda,
+            ruedaDelanteraDerecha,
+            ruedaTraseraIzquierda,
+            ruedaTraseraDerecha
+        };
+
+        foreach (Transform rueda in ruedas)
+        {
+            if (rueda != null)
+                rueda.Rotate(
+                    Vector3.right,
+                    angulo,
+                    Space.Self
+                );
+        }
     }
 }
