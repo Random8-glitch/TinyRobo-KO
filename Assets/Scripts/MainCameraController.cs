@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 /// Controlador de cámara top-down con búsqueda automática
@@ -31,17 +30,22 @@ public class MainCameraController : MonoBehaviour
     [SerializeField] private bool debugLogs = false;
 
     private Quaternion initialRotation;
-    private float initialHeight;
+    private float distanciaVerticalJugador;
     private Vector3 velocity = Vector3.zero;
 
     private void Start()
     {
-        // Guardar rotación y altura inicial
+        // Guardar rotación inicial.
         initialRotation = transform.rotation;
-        initialHeight = transform.position.y;
 
-        // Buscar automáticamente al jugador
+        // Buscar automáticamente al jugador.
         BuscarJugador();
+
+        if (target != null)
+        {
+            distanciaVerticalJugador =
+                transform.position.y - target.position.y;
+        }
     }
 
     private void BuscarJugador()
@@ -140,8 +144,9 @@ public class MainCameraController : MonoBehaviour
             }
         }
 
-        // Mantener altura original
-        desiredPos.y = initialHeight;
+        // Mantener la distancia vertical inicial respecto al jugador.
+        desiredPos.y =
+            target.position.y + distanciaVerticalJugador;
 
         // Aplicar límites
         if (useBounds)
@@ -172,13 +177,19 @@ public class MainCameraController : MonoBehaviour
             desiredPos.z = clampedZ;
         }
 
-        // Movimiento suavizado
-        transform.position = Vector3.SmoothDamp(
+        // Movimiento suavizado horizontal.
+        Vector3 nuevaPosicion = Vector3.SmoothDamp(
             transform.position,
             desiredPos,
             ref velocity,
             followSmoothTime
         );
+
+        // Mantener exactamente la distancia vertical respecto al jugador.
+        nuevaPosicion.y =
+            target.position.y + distanciaVerticalJugador;
+
+        transform.position = nuevaPosicion;
     }
 
     private void OnDrawGizmos()

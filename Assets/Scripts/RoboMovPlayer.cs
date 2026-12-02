@@ -86,6 +86,21 @@ public class RoboMovPlayer : MonoBehaviour
 
     private float staminaActual;
 
+    [Header("Correccion de rotacion en el aire")]
+    [SerializeField] private float toleranciaRotacionX = 2f;
+    [SerializeField] private float impulsoSaltoRotacion = 5f;
+
+    private bool corrigiendoRotacionX;
+
+    private float alturaYOriginal;
+    private float alturaYAnterior;
+
+    [SerializeField] private float aumentoYParaVelocidadMinima = 5f;
+    [SerializeField] private float velocidadPerdidaDuranteSubida = 2f;
+
+    [SerializeField] private float velocidadGanadaPorUnidadDeBajada = 4f;
+    [SerializeField] private float perdidaVelocidadExtraPorSegundo = 2f;
+
     private void Start()
     {
         GameObject objetoBarraStamina =
@@ -127,12 +142,20 @@ public class RoboMovPlayer : MonoBehaviour
             barraStamina.value = staminaActual;
             barraStamina.gameObject.SetActive(false);
         }
+
+        alturaYOriginal = transform.position.y;
+        alturaYAnterior = alturaYOriginal;
     }
 
     private void Update()
     {
-        if (girando || empujado || aturdido)
+        if (girando ||
+            empujado ||
+            aturdido ||
+            corrigiendoRotacionX)
+        {
             return;
+        }
 
         float giro = 0f;
 
@@ -152,9 +175,29 @@ public class RoboMovPlayer : MonoBehaviour
         if (retrocesoActivo || empujeParedActivo)
             return;
 
-        // Recuperar referencia si el manager se inicializa después.
-        if (playerDataManager == null)
-            playerDataManager = PlayerDataManager.Instance;
+        // Unity puede representar -180 grados como 180 grados.
+        float diferenciaRotacionX = Mathf.Abs(
+            Mathf.DeltaAngle(
+                transform.eulerAngles.x,
+                -180f
+            )
+        );
+
+        if (!corrigiendoRotacionX &&
+            diferenciaRotacionX <= toleranciaRotacionX)
+        {
+            StartCoroutine(CorregirRotacionEnSalto());
+            return;
+        }
+
+        if (corrigiendoRotacionX)
+            return;
+
+        AplicarPerdidaVelocidadPorAltura();
+
+// Recuperar referencia si el manager se inicializa después.
+if (playerDataManager == null)
+    playerDataManager = PlayerDataManager.Instance;
 
         // ToggleMov activo: movimiento automático.
         // ToggleMov desactivado: movimiento manual.
@@ -935,5 +978,93 @@ public class RoboMovPlayer : MonoBehaviour
 
         textoVelocidad.text =
             $"Velocidad: {velocidadMostrada:0.00}";
+    }
+
+    private IEnumerator CorregirRotacionEnSalto()
+    {
+        corrigiendoRotacionX = true;
+
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = Vector3.zero;
+
+        Vector3 eulerAngles = transform.eulerAngles;
+
+        Quaternion rotacionVertical =
+            Quaternion.Euler(
+                0f,
+                eulerAngles.y,
+                0f
+            );
+
+        rb.MoveRotation(rotacionVertical);
+
+        rb.AddForce(
+            Vector3.up * impulsoSaltoRotacion,
+            ForceMode.Impulse
+        );
+
+        yield return new WaitForFixedUpdate();
+
+        corrigiendoRotacionX = false;
+    }
+
+    private void AplicarPerdidaVelocidadPorAltura()
+    {
+        float alturaActual = transform.position.y;
+        float cambioAltura = alturaActual - alturaYAnterior;
+
+        alturaYAnterior = alturaActual;
+
+        // El jugador está subiendo: pierde velocidad progresivamente.
+        if (cambioAltura > 0f)
+        {
+            float alturaMaximaPerdida = Mathf.Max(
+                0.01f,
+                aumentoYParaVelocidadMinima
+            );
+
+            float progresoAltura = Mathf.InverseLerp(
+                0f,
+                alturaMaximaPerdida,
+                alturaActual - alturaYOriginal
+            );
+
+            float velocidadObjetivo = Mathf.Lerp(
+                velocidadMaxima,
+                velocidadMinima,
+                progresoAltura
+            );
+
+            velocidadActual = Mathf.MoveTowards(
+                velocidadActual,
+                velocidadObjetivo,
+                velocidadPerdidaDuranteSubida *
+                Time.fixedDeltaTime
+            );
+        }
+        // El jugador está bajando: gana velocidad según la distancia bajada.
+        else if (cambioAltura < 0f)
+        {
+            float velocidadGanada =
+                -cambioAltura *
+                velocidadGanadaPorUnidadDeBajada;
+
+            velocidadActual += velocidadGanada;
+        }
+        // La altura no cambia: se elimina progresivamente la velocidad extra.
+        else if (velocidadActual > velocidadMaxima)
+        {
+            velocidadActual = Mathf.MoveTowards(
+                velocidadActual,
+                velocidadMaxima,
+                perdidaVelocidadExtraPorSegundo *
+                Time.fixedDeltaTime
+            );
+        }
+
+        velocidadActual = Mathf.Max(
+            velocidadMinimaTrasImpacto,
+            velocidadActual
+        );
     }
 }
