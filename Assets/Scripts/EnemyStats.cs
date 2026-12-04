@@ -6,6 +6,7 @@ public class EnemyStats : MonoBehaviour
     [SerializeField] public float vidaMax = 100f;
     [SerializeField] public float vida = 100f;
 
+    [SerializeField] private float dañoTeclaK = 10f;
     [SerializeField] private TMP_Text textoVida;
 
     private bool enemigoDerrotado;
@@ -18,6 +19,14 @@ public class EnemyStats : MonoBehaviour
     private void Start()
     {
         ActualizarTexto();
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.K))
+        {
+            RecibirDanio(dañoTeclaK);
+        }
     }
 
     private void BuscarTextoVida()

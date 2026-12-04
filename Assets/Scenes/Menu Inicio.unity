@@ -2028,9 +2028,15 @@ MonoBehaviour:
   tokenEnemigos:
     cantidad: 0
   jefes:
-  - nombreJefe: 
-    escenaJefe: 
-    tokensNecesarios: 5
+  - nombreJefe: Zack
+    escenaJefe: PeleaZack
+    tokensNecesarios: 1
+  - nombreJefe: Kira
+    escenaJefe: PeleaKira
+    tokensNecesarios: 10
+  - nombreJefe: Match
+    escenaJefe: PeleaMatch
+    tokensNecesarios: 3
 --- !u!4 &1243053330
 Transform:
   m_ObjectHideFlags: 0

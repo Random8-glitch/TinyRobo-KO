@@ -25,12 +25,16 @@ public class TokenManager : MonoBehaviour
 
     public static TokenManager Instance { get; private set; }
 
+    public event Action<int> TokensEnemigosCambiados;
+
     [Header("Tokens obtenidos")]
-    [SerializeField] private TokenEnemigos tokenEnemigos =
+    [SerializeField]
+    private TokenEnemigos tokenEnemigos =
         new TokenEnemigos();
 
     [Header("Jefes desbloqueables")]
-    [SerializeField] private List<JefeDesbloqueable> jefes =
+    [SerializeField]
+    private List<JefeDesbloqueable> jefes =
         new List<JefeDesbloqueable>();
 
     public int CantidadTokenEnemigos
@@ -53,11 +57,25 @@ public class TokenManager : MonoBehaviour
     public void AñadirTokenEnemigos(int cantidad = 1)
     {
         tokenEnemigos.Añadir(cantidad);
+
+        TokensEnemigosCambiados?.Invoke(CantidadTokenEnemigos);
+    }
+
+    public void ReiniciarTokenEnemigos()
+    {
+        tokenEnemigos = new TokenEnemigos();
+
+        TokensEnemigosCambiados?.Invoke(CantidadTokenEnemigos);
     }
 
     public bool GastarTokenEnemigos(int cantidad)
     {
-        return tokenEnemigos.Gastar(cantidad);
+        bool seGastaronTokens = tokenEnemigos.Gastar(cantidad);
+
+        if (seGastaronTokens)
+            TokensEnemigosCambiados?.Invoke(CantidadTokenEnemigos);
+
+        return seGastaronTokens;
     }
 
     public bool EstaJefeDesbloqueado(int indiceJefe)
@@ -90,5 +108,13 @@ public class TokenManager : MonoBehaviour
     {
         return indiceJefe >= 0 &&
             indiceJefe < jefes.Count;
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.M))
+        {
+            AñadirTokenEnemigos();
+        }
     }
 }
