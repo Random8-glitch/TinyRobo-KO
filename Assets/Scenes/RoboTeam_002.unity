@@ -542,6 +542,7 @@ MonoBehaviour:
   puntoDeSpawn: {fileID: 336466222}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!4 &336466222
 Transform:
   m_ObjectHideFlags: 0
@@ -702,12 +703,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoboMovEnemy
   velocidad: 5.5
+  velocidadMinima: 3
+  velocidadMaxima: 9
+  aceleracion: 0.5
+  velocidadImpactoMinima: 1
+  velocidadImpactoMaxima: 10
+  perdidaMaximaPared: 5
+  perdidaMaximaPlayer: 4
+  velocidadMinimaTrasImpacto: 1
+  multiplicadorImpactoFrontal: 1.25
+  multiplicadorImpactoLateral: 0.65
   tiempoDeGiro: 1
   velocidadGiroMinima: 80
   velocidadGiroMaxima: 110
   distanciaRebote: 0.5
   distanciaRebotePlayer: 1
   tiempoAturdido: 1
+  giroPersecucion: 120
+  fuerzaRetrocesoMinima: 1.5
+  fuerzaRetrocesoMaxima: 8
+  duracionRetroceso: 0.18
+  velocidadReferenciaRebote: 5
+  duracionRebotePared: 0.25
+  permitirControlVelocidadIA: 1
+  desaceleracion: 4
+  enemyPerception: {fileID: 0}
+  distanciaEvitacionTrampa: 3
+  ruedaDelanteraIzquierda: {fileID: 0}
+  ruedaDelanteraDerecha: {fileID: 0}
+  ruedaTraseraIzquierda: {fileID: 0}
+  ruedaTraseraDerecha: {fileID: 0}
+  radioRueda: 0.35
+  multiplicadorGiroRueda: 1
+  sentidoGiroRueda: -1
 --- !u!114 &340384553
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -722,6 +750,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
   vidaMax: 175
   vida: 175
+  "da\xF1oTeclaK": 10
   textoVida: {fileID: 1445811716}
 --- !u!4 &340384554
 Transform:
@@ -774,16 +803,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ManagerWeaponEnemy
   weaponList: {fileID: 0}
-  weaponHolders:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
   weaponSlotImages:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   autoEquipOnAwake: 1
   maxScanWeaponID: 64
+  chipsDisponibles: []
 --- !u!114 &340384557
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -848,7 +874,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   percepcion: {fileID: 340384558}
   analisisArmas: {fileID: 340384557}
-  jugador: {fileID: 1873017252}
   porcentajeVidaRetirada: 30
   distanciaReanudarAtaque: 10
   distanciaIdeal: 5
@@ -858,7 +883,18 @@ MonoBehaviour:
   intensidadRetiradaDiagonal: 0.35
   tiempoCambioRodeo: 3
   intervaloDecision: 0.25
+  tiempoMaximoSinAvance: 1.5
+  distanciaMinimaAvance: 0.15
+  duracionRumboEscape: 1.2
+  fuerzaPersecucionEscape: 0.75
   estadoActual: 0
+  usarNavMesh: 0
+  toleranciaAltura: 1.25
+  alturaPivoteRobot: 0
+  alturaPivoteJugador: 0
+  radioMuestreo: 0.8
+  intervaloRuta: 0.45
+  desnivelJugador: 0
 --- !u!1 &440813430
 GameObject:
   m_ObjectHideFlags: 0
@@ -912,6 +948,10 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  uiHabilidadEspecialImages:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!114 &440813434
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -925,16 +965,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ManagerWeaponEnemy
   weaponList: {fileID: 11400000, guid: 6746d2ed0d306964d80b6cd6a2a1f590, type: 2}
-  weaponHolders:
-  - {fileID: 1516479360}
-  - {fileID: 2132792229}
-  - {fileID: 1404514592}
   weaponSlotImages:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   autoEquipOnAwake: 1
   maxScanWeaponID: 64
+  chipsDisponibles: []
 --- !u!114 &440813435
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1981,7 +2018,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1445811714}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
@@ -2583,7 +2620,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1687833518}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
