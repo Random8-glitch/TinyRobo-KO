@@ -100,6 +100,7 @@ public class RoboMovPlayer : MonoBehaviour
 
     [SerializeField] private float velocidadGanadaPorUnidadDeBajada = 4f;
     [SerializeField] private float perdidaVelocidadExtraPorSegundo = 2f;
+    [SerializeField] private float velocidadMaximaDuranteBajada = 14f;
 
     private void Start()
     {
@@ -1042,14 +1043,22 @@ if (playerDataManager == null)
                 Time.fixedDeltaTime
             );
         }
-        // El jugador está bajando: gana velocidad según la distancia bajada.
+        // El jugador está bajando: gana velocidad con un límite.
         else if (cambioAltura < 0f)
         {
             float velocidadGanada =
                 -cambioAltura *
                 velocidadGanadaPorUnidadDeBajada;
 
-            velocidadActual += velocidadGanada;
+            float limiteVelocidad = Mathf.Max(
+                velocidadMaxima,
+                velocidadMaximaDuranteBajada
+            );
+
+            velocidadActual = Mathf.Min(
+                velocidadActual + velocidadGanada,
+                limiteVelocidad
+            );
         }
         // La altura no cambia: se elimina progresivamente la velocidad extra.
         else if (velocidadActual > velocidadMaxima)
@@ -1065,6 +1074,21 @@ if (playerDataManager == null)
         velocidadActual = Mathf.Max(
             velocidadMinimaTrasImpacto,
             velocidadActual
+        );
+    }
+
+    public void ReducirVelocidad(float cantidadPorSegundo)
+    {
+        if (cantidadPorSegundo <= 0f)
+            return;
+
+        float perdidaVelocidad =
+            cantidadPorSegundo *
+            Time.fixedDeltaTime;
+
+        velocidadActual = Mathf.Max(
+            velocidadMinimaTrasImpacto,
+            velocidadActual - perdidaVelocidad
         );
     }
 }

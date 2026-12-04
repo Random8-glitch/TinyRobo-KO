@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using TMPro;
 
@@ -8,6 +7,8 @@ public class EnemyStats : MonoBehaviour
     [SerializeField] public float vida = 100f;
 
     [SerializeField] private TMP_Text textoVida;
+
+    private bool enemigoDerrotado;
 
     private void Awake()
     {
@@ -46,12 +47,22 @@ public class EnemyStats : MonoBehaviour
 
     public void RecibirDanio(float cantidad)
     {
+        if (enemigoDerrotado)
+            return;
+
         vida = Mathf.Max(0f, vida - cantidad);
 
         ActualizarTexto();
 
         if (vida <= 0f)
         {
+            enemigoDerrotado = true;
+
+            if (TokenManager.Instance != null)
+            {
+                TokenManager.Instance.AñadirTokenEnemigos();
+            }
+
             Destroy(gameObject);
         }
     }
@@ -61,7 +72,8 @@ public class EnemyStats : MonoBehaviour
         if (textoVida != null)
         {
             textoVida.text =
-                $"Enemy Vida: {Mathf.CeilToInt(vida)}/{Mathf.CeilToInt(vidaMax)}";
+                $"Enemy Vida: {Mathf.CeilToInt(vida)}/" +
+                $"{Mathf.CeilToInt(vidaMax)}";
         }
     }
 }

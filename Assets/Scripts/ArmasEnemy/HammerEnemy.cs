@@ -36,6 +36,10 @@ public class HammerEnemy : MonoBehaviour
     [SerializeField] private float danioMaximo = 40f;
     [SerializeField] private float tiempoCargaCompleta = 20f;
 
+    [Header("Partículas de impacto")]
+    [Tooltip("Partículas que se activan cuando el punto de impacto golpea al jugador.")]
+    [SerializeField] private ParticleSystem[] particulasImpacto;
+
     private int playerLayer;
     private GameObject playerDentro;
 
@@ -77,6 +81,8 @@ public class HammerEnemy : MonoBehaviour
 
         if (playerLayer == -1)
             Debug.LogError("No existe la layer Player.");
+
+        DesactivarParticulasImpacto();
     }
 
     private void Update()
@@ -327,6 +333,8 @@ public class HammerEnemy : MonoBehaviour
 
         danoAplicado = true;
 
+        ActivarParticulasImpacto();
+
         float danioFinal =
             danioGolpe * ObtenerMultiplicadorChip();
 
@@ -442,6 +450,59 @@ public class HammerEnemy : MonoBehaviour
             puntoImpacto.position,
             radioDeteccion
         );
+    }
+
+    private void ReproducirParticulasImpacto(Vector3 posicion)
+    {
+        if (particulasImpacto == null)
+            return;
+
+        foreach (ParticleSystem particula in particulasImpacto)
+        {
+            if (particula != null)
+            {
+                // Activa el sistema de partículas en la posición especificada
+                Instantiate(particula, posicion, Quaternion.identity);
+            }
+        }
+    }
+
+    private void DesactivarParticulasImpacto()
+    {
+        if (particulasImpacto == null)
+            return;
+
+        foreach (ParticleSystem particula in particulasImpacto)
+        {
+            if (particula == null)
+                continue;
+
+            particula.Stop(
+                true,
+                ParticleSystemStopBehavior.StopEmittingAndClear
+            );
+
+            particula.gameObject.SetActive(false);
+        }
+    }
+
+    private void ActivarParticulasImpacto()
+    {
+        if (particulasImpacto == null)
+            return;
+
+        foreach (ParticleSystem particula in particulasImpacto)
+        {
+            if (particula == null)
+                continue;
+
+            particula.gameObject.SetActive(true);
+            particula.Stop(
+                true,
+                ParticleSystemStopBehavior.StopEmittingAndClear
+            );
+            particula.Play();
+        }
     }
 }
 
