@@ -1,6 +1,6 @@
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 using System.Collections;
 
 public class TeleporteDePuertas : MonoBehaviour
@@ -44,7 +44,7 @@ public class TeleporteDePuertas : MonoBehaviour
     public float frecuenciaPasos = 1.8f;
 
     [Header("Transicion")]
-    public CanvasGroup pantallaNegra;
+    public Image pantallaNegra;
     public float velocidadFundido = 1.5f;
 
     [Header("Escena")]
@@ -77,7 +77,11 @@ public class TeleporteDePuertas : MonoBehaviour
         }
 
         if (pantallaNegra != null)
-            pantallaNegra.alpha = 0f;
+        {
+            Color color = pantallaNegra.color;
+            color.a = 0f;
+            pantallaNegra.color = color;
+        }
     }
 
 
@@ -289,14 +293,17 @@ public class TeleporteDePuertas : MonoBehaviour
 
         if (pantallaNegra != null)
         {
-            while (pantallaNegra.alpha < 1f)
+            while (pantallaNegra.color.a < 1f)
             {
-                pantallaNegra.alpha = Mathf.MoveTowards(
-                    pantallaNegra.alpha,
+                Color color = pantallaNegra.color;
+
+                color.a = Mathf.MoveTowards(
+                    color.a,
                     1f,
-                    Mathf.Max(velocidadFundido, 0f) *
-                    Time.deltaTime
+                    Mathf.Max(velocidadFundido, 0f) * Time.deltaTime
                 );
+
+                pantallaNegra.color = color;
 
                 yield return null;
             }
