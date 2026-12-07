@@ -273,14 +273,14 @@ RectTransform:
   m_GameObject: {fileID: 349662320}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.2713492, y: 0.82463175, z: 1.0707}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 215, y: -289}
+  m_AnchoredPosition: {x: 43, y: -327}
   m_SizeDelta: {x: -476.4103, y: -653.665}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &349662322
@@ -303,8 +303,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: f316dc39a38065a4d9480b06d3910f17, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -433,6 +433,143 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &636177499
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 636177500}
+  - component: {fileID: 636177502}
+  - component: {fileID: 636177501}
+  m_Layer: 5
+  m_Name: Nombre del Personaje (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &636177500
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 636177499}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.1326, y: 1.1326, z: 1.1326}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1926356532}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -710, y: -165}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &636177501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 636177499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Zack
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 75414e4275af9c549a8b7c53792e9075, type: 2}
+  m_sharedMaterial: {fileID: 4687581282493793625, guid: 75414e4275af9c549a8b7c53792e9075, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4285268992
+  m_fontColor: {r: 0, g: 0.015841227, b: 0.4245283, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 78.8
+  m_fontSizeBase: 78.8
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: -89.10641, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &636177502
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 636177499}
+  m_CullTransparentMesh: 1
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
@@ -597,14 +734,14 @@ RectTransform:
   m_GameObject: {fileID: 964714859}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.4066, y: 1.4066, z: 1.4066}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -327, y: -61}
+  m_AnchoredPosition: {x: -657, y: -154}
   m_SizeDelta: {x: 238.5, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &964714861
@@ -627,7 +764,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 9d788be7aba859143acb5ba0b147607f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -672,14 +809,14 @@ RectTransform:
   m_GameObject: {fileID: 1001520752}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 2.2268, z: 1}
+  m_LocalScale: {x: 4.1216736, y: 1.8783565, z: 0.8435227}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 620, y: -62}
+  m_AnchoredPosition: {x: 116, y: 185}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1001520754
@@ -702,7 +839,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 3fbad08ce2827ed4780c8f1ee6dd3de6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -747,7 +884,7 @@ RectTransform:
   m_GameObject: {fileID: 1296799189}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 2.2268, z: 1}
+  m_LocalScale: {x: 1.4899, y: 2.2268, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1926356532}
@@ -829,7 +966,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -369, y: -159}
+  m_AnchoredPosition: {x: -708, y: -267}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1314089160
@@ -854,8 +991,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Texto de ejemplo
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9d3f551ad706565439749804a10e8b86, type: 2}
+  m_sharedMaterial: {fileID: -4284259208242903043, guid: 9d3f551ad706565439749804a10e8b86, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -879,8 +1016,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 58.3
+  m_fontSizeBase: 58.3
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -918,7 +1055,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -1137.6555, w: 0}
+  m_margin: {x: 0, y: 0, z: -1448.2078, w: -134.93556}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -931,6 +1068,81 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1314089158}
+  m_CullTransparentMesh: 1
+--- !u!1 &1573845849
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1573845850}
+  - component: {fileID: 1573845852}
+  - component: {fileID: 1573845851}
+  m_Layer: 5
+  m_Name: Fondo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1573845850
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1573845849}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.50595295, y: 0.50595295, z: 0.50595295}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1926356532}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 964, y: 538}
+  m_SizeDelta: {x: 3839.9998, y: 2160}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1573845851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1573845849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: d2811a1816efdfb41a6a5a1127f4fc75, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1573845852
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1573845849}
   m_CullTransparentMesh: 1
 --- !u!1 &1797823546
 GameObject:
@@ -959,14 +1171,14 @@ RectTransform:
   m_GameObject: {fileID: 1797823546}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.1326, y: 1.1326, z: 1.1326}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -326.8, y: -64}
+  m_AnchoredPosition: {x: -705, y: -157}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1797823548
@@ -989,17 +1201,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Nombre del Personaje
+  m_text: Zack
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 75414e4275af9c549a8b7c53792e9075, type: 2}
+  m_sharedMaterial: {fileID: 4687581282493793625, guid: 75414e4275af9c549a8b7c53792e9075, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1016,8 +1228,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 78.8
+  m_fontSizeBase: 78.8
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1055,7 +1267,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -89.10641, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1163,11 +1375,13 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1573845850}
   - {fileID: 1001520753}
   - {fileID: 1296799190}
   - {fileID: 349662321}
   - {fileID: 1314089159}
   - {fileID: 964714860}
+  - {fileID: 636177500}
   - {fileID: 1797823547}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1227,57 +1441,46 @@ MonoBehaviour:
   imagenPersonajeUISecundaria: {fileID: 1296799191}
   dialogos:
   - nombrePersonaje: zack
-    texto: aca pruieva de dialogo jasjas
-    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    texto: . . . .
+    imagenPersonaje: {fileID: 21300000, guid: 3fbad08ce2827ed4780c8f1ee6dd3de6, type: 3}
     activarSaltoPersonaje: 1
     activarMovimientoLateral: 0
     activarAgitacion: 0
     activarFadePersonaje: 0
   - nombrePersonaje: zack
-    texto: a que pedo de repente soyu estos dos todos apacurrados
-    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    texto: "Este es tu primer torneo, \xBFVerdad?"
+    imagenPersonaje: {fileID: 21300000, guid: a45de5334f5ec1a4181baf8d0b74aec6, type: 3}
     activarSaltoPersonaje: 1
     activarMovimientoLateral: 0
     activarAgitacion: 0
     activarFadePersonaje: 0
   - nombrePersonaje: zack
-    texto: a que pedo de repente soyu estos dos todos apacurrados
-    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
-    activarSaltoPersonaje: 0
-    activarMovimientoLateral: 1
-    activarAgitacion: 0
-    activarFadePersonaje: 0
-  - nombrePersonaje: zack
-    texto: a que pedo de repente soyu estos dos todos apacurrados
-    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
-    activarSaltoPersonaje: 0
-    activarMovimientoLateral: 1
-    activarAgitacion: 0
-    activarFadePersonaje: 0
-  - nombrePersonaje: zack
-    texto: a que pedo de repente soyu estos dos todos apacurrados
-    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
-    activarSaltoPersonaje: 0
-    activarMovimientoLateral: 0
-    activarAgitacion: 1
-    activarFadePersonaje: 0
-  - nombrePersonaje: zack
-    texto: a que pedo de repente soyu estos dos todos apacurrados
-    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
-    activarSaltoPersonaje: 0
-    activarMovimientoLateral: 0
-    activarAgitacion: 1
-    activarFadePersonaje: 0
-  - nombrePersonaje: zack
-    texto: a que pedo de repente soyu estos dos todos apacurrados
-    imagenPersonaje: {fileID: 21300000, guid: 8e91c8ca16b1ece428aca5b64709728c, type: 3}
-    activarSaltoPersonaje: 0
+    texto: "Dime chismoso... pero si ganaras, \xBFQue te conseguirias con el premio?"
+    imagenPersonaje: {fileID: 21300000, guid: d3fa1e90c9a0c0c44bd397db1ad5ef71, type: 3}
+    activarSaltoPersonaje: 1
     activarMovimientoLateral: 0
     activarAgitacion: 0
-    activarFadePersonaje: 1
+    activarFadePersonaje: 0
   - nombrePersonaje: zack
-    texto: a que pedo de repente soyu estos dos todos apacurrados
-    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    texto: La verdad... yo usaria el dinero del premio para poder apoyar con los
+      estudios de mi hermanita Kira
+    imagenPersonaje: {fileID: 21300000, guid: 9e7eef651affd6f458ae35a9a3eb7b6a, type: 3}
+    activarSaltoPersonaje: 1
+    activarMovimientoLateral: 0
+    activarAgitacion: 0
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: "\xA1Hey! Solo te lo comparto, no es para que sientas pena por mi, \xA1En
+      serio!"
+    imagenPersonaje: {fileID: 21300000, guid: 5aeccc58cfd71f942b74688832992341, type: 3}
+    activarSaltoPersonaje: 1
+    activarMovimientoLateral: 0
+    activarAgitacion: 0
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: "\xA1Asi que muestra tu grandioso robot! Te va a gustar la arena que he
+      preparado, buena suete!"
+    imagenPersonaje: {fileID: 21300000, guid: a07719fcd90172841a63f68ca72cd967, type: 3}
     activarSaltoPersonaje: 1
     activarMovimientoLateral: 0
     activarAgitacion: 0
