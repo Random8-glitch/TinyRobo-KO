@@ -1479,7 +1479,7 @@ MonoBehaviour:
     activarFadePersonaje: 0
   - nombrePersonaje: zack
     texto: "\xA1Asi que muestra tu grandioso robot! Te va a gustar la arena que he
-      preparado, buena suete!"
+      preparado, buena surete!"
     imagenPersonaje: {fileID: 21300000, guid: a07719fcd90172841a63f68ca72cd967, type: 3}
     activarSaltoPersonaje: 1
     activarMovimientoLateral: 0

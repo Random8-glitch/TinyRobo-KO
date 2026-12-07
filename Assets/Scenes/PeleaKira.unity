@@ -6466,6 +6466,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 340384554}
+  - component: {fileID: 340384560}
   - component: {fileID: 340384552}
   - component: {fileID: 340384553}
   - component: {fileID: 340384556}
@@ -6596,7 +6597,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 340384547}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6d8f6850ec50fc544951d23451d5117e, type: 3}
   m_Name: 
@@ -6794,6 +6795,45 @@ MonoBehaviour:
   - 120
   - -120
   - 180
+--- !u!114 &340384560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 340384547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aedbafc59ecb4194bbc7a893f6d57491, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoboCombateHuyeRuta
+  movimiento: {fileID: 340384552}
+  objetivo: {fileID: 0}
+  rutaEscape: []
+  distanciaLlegada: 1
+  repetirRuta: 0
+  comenzarEnPuntoMasCercano: 0
+  distanciaAtaque: 3
+  tiempoEntreAtaques: 1.5
+  velocidadGiroCombate: 180
+  alEntrarEnCombate:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 340384547}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  alAtacar:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &345462337 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2280437662045093600, guid: 3b225b364431ee245a71d42a06140709, type: 3}
@@ -59395,8 +59435,8 @@ Transform:
   m_GameObject: {fileID: 919132148303933759}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000058114523}
-  m_LocalPosition: {x: 0, y: 0.27, z: 0}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalPosition: {x: 0.0002405, y: 0.13, z: -0.0000012793}
+  m_LocalScale: {x: 0.008323513, y: 0.008323513, z: 0.008323513}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4341307820309154079}
@@ -59983,8 +60023,8 @@ Transform:
   m_GameObject: {fileID: 6764443773201489247}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000058114523}
-  m_LocalPosition: {x: -23.949541, y: 0.26999986, z: -23.967606}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalPosition: {x: -19.934, y: 0.13, z: -19.949}
+  m_LocalScale: {x: 0.008323513, y: 0.008323513, z: 0.008323513}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -60370,8 +60410,8 @@ Transform:
   m_GameObject: {fileID: 6089766047194784501}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000058114523}
-  m_LocalPosition: {x: 23.949598, y: 0.26999986, z: -23.967548}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalPosition: {x: 19.934, y: 0.13, z: -19.949}
+  m_LocalScale: {x: 0.008323513, y: 0.008323513, z: 0.008323513}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -61463,8 +61503,8 @@ Transform:
   m_GameObject: {fileID: 1904646788099063155}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000058114523}
-  m_LocalPosition: {x: 23.949541, y: 0.26999986, z: 23.930965}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalPosition: {x: 19.934, y: 0.13, z: 19.918}
+  m_LocalScale: {x: 0.008323513, y: 0.008323513, z: 0.008323513}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -61925,8 +61965,8 @@ Transform:
   m_GameObject: {fileID: 4236404236146235766}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000058114523}
-  m_LocalPosition: {x: -23.95557, y: 0.26999986, z: 23.930908}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalPosition: {x: -19.938, y: 0.13, z: 19.918}
+  m_LocalScale: {x: 0.008323513, y: 0.008323513, z: 0.008323513}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
