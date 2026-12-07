@@ -211,6 +211,8 @@ public class TeleporteDePuertas : MonoBehaviour
             0.01f
         );
 
+        float tiempoFundido = 0f;
+
         bool puertasAbiertas = false;
         bool camaraEnDestino = false;
 
@@ -263,6 +265,23 @@ public class TeleporteDePuertas : MonoBehaviour
                 camaraEnDestino = true;
             }
 
+            // Movimiento progresivo de la pantalla negra
+            if (pantallaNegra != null)
+            {
+                tiempoFundido += Time.deltaTime;
+
+                Color color = pantallaNegra.color;
+
+                color.a = Mathf.MoveTowards(
+                    color.a,
+                    1f,
+                    Mathf.Max(velocidadFundido, 0f) *
+                    Time.deltaTime
+                );
+
+                pantallaNegra.color = color;
+            }
+
             // Apertura simultanea de puertas
             if (!puertasAbiertas)
             {
@@ -300,7 +319,8 @@ public class TeleporteDePuertas : MonoBehaviour
                 color.a = Mathf.MoveTowards(
                     color.a,
                     1f,
-                    Mathf.Max(velocidadFundido, 0f) * Time.deltaTime
+                    Mathf.Max(velocidadFundido, 0f) *
+                    Time.deltaTime
                 );
 
                 pantallaNegra.color = color;

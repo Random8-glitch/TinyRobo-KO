@@ -263,7 +263,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &349662321
 RectTransform:
   m_ObjectHideFlags: 0
@@ -275,11 +275,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1001520753}
-  - {fileID: 1314089159}
-  - {fileID: 964714860}
-  - {fileID: 1797823547}
+  m_Children: []
   m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -604,11 +600,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 349662321}
+  m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -542, y: 228}
+  m_AnchoredPosition: {x: -327, y: -61}
   m_SizeDelta: {x: 238.5, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &964714861
@@ -676,14 +672,14 @@ RectTransform:
   m_GameObject: {fileID: 1001520752}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 2.2268, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 349662321}
+  m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -952, y: 0}
+  m_AnchoredPosition: {x: 620, y: -62}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1001520754
@@ -706,7 +702,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -723,6 +719,81 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1001520752}
+  m_CullTransparentMesh: 1
+--- !u!1 &1296799189
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1296799190}
+  - component: {fileID: 1296799192}
+  - component: {fileID: 1296799191}
+  m_Layer: 5
+  m_Name: Personaje (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1296799190
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1296799189}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 2.2268, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1926356532}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 620, y: -62}
+  m_SizeDelta: {x: 400, y: 400}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1296799191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1296799189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 8e91c8ca16b1ece428aca5b64709728c, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1296799192
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1296799189}
   m_CullTransparentMesh: 1
 --- !u!1 &1314089158
 GameObject:
@@ -754,11 +825,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 349662321}
+  m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -584, y: 130}
+  m_AnchoredPosition: {x: -369, y: -159}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1314089160
@@ -891,11 +962,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 349662321}
+  m_Father: {fileID: 1926356532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -541.8, y: 225}
+  m_AnchoredPosition: {x: -326.8, y: -64}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1797823548
@@ -1092,7 +1163,12 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1001520753}
+  - {fileID: 1296799190}
   - {fileID: 349662321}
+  - {fileID: 1314089159}
+  - {fileID: 964714860}
+  - {fileID: 1797823547}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1148,12 +1224,77 @@ MonoBehaviour:
   textoNombre: {fileID: 1797823548}
   textoDialogo: {fileID: 1314089160}
   imagenPersonajeUI: {fileID: 1001520754}
-  dialogos: []
+  imagenPersonajeUISecundaria: {fileID: 1296799191}
+  dialogos:
+  - nombrePersonaje: zack
+    texto: aca pruieva de dialogo jasjas
+    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    activarSaltoPersonaje: 1
+    activarMovimientoLateral: 0
+    activarAgitacion: 0
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: a que pedo de repente soyu estos dos todos apacurrados
+    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    activarSaltoPersonaje: 1
+    activarMovimientoLateral: 0
+    activarAgitacion: 0
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: a que pedo de repente soyu estos dos todos apacurrados
+    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    activarSaltoPersonaje: 0
+    activarMovimientoLateral: 1
+    activarAgitacion: 0
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: a que pedo de repente soyu estos dos todos apacurrados
+    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    activarSaltoPersonaje: 0
+    activarMovimientoLateral: 1
+    activarAgitacion: 0
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: a que pedo de repente soyu estos dos todos apacurrados
+    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    activarSaltoPersonaje: 0
+    activarMovimientoLateral: 0
+    activarAgitacion: 1
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: a que pedo de repente soyu estos dos todos apacurrados
+    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    activarSaltoPersonaje: 0
+    activarMovimientoLateral: 0
+    activarAgitacion: 1
+    activarFadePersonaje: 0
+  - nombrePersonaje: zack
+    texto: a que pedo de repente soyu estos dos todos apacurrados
+    imagenPersonaje: {fileID: 21300000, guid: 8e91c8ca16b1ece428aca5b64709728c, type: 3}
+    activarSaltoPersonaje: 0
+    activarMovimientoLateral: 0
+    activarAgitacion: 0
+    activarFadePersonaje: 1
+  - nombrePersonaje: zack
+    texto: a que pedo de repente soyu estos dos todos apacurrados
+    imagenPersonaje: {fileID: 21300000, guid: 11fe30ef0f915f445906fcc4cc242c45, type: 3}
+    activarSaltoPersonaje: 1
+    activarMovimientoLateral: 0
+    activarAgitacion: 0
+    activarFadePersonaje: 0
   teclaInteractuar: 101
   tagJugador: Player
-  velocidadTexto: 0.04
-  iniciarAlComenzarEscena: 0
-  pausarJuegoDuranteDialogo: 1
+  velocidadTexto: 0.01
+  iniciarAlComenzarEscena: 1
+  pausarJuegoDuranteDialogo: 0
+  activarSaltoPersonaje: 1
+  alturaSaltoPersonaje: 20
+  duracionSaltoPersonaje: 0.5
+  distanciaMovimientoLateral: 35
+  duracionMovimientoLateral: 0.5
+  intensidadAgitacion: 8
+  duracionAgitacion: 0.35
+  duracionFadePersonaje: 3
 --- !u!1 &2134353063
 GameObject:
   m_ObjectHideFlags: 0
