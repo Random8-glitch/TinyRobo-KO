@@ -178,11 +178,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
   prefabs:
   - {fileID: 6711940482446352379, guid: 63a17b06fed45f54caab78556022ec22, type: 3}
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
   - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
   puntoDeSpawn: {fileID: 8707017982209554780}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &3286762226813994470
 GameObject:
   m_ObjectHideFlags: 0
@@ -473,11 +473,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
   prefabs:
   - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
+  - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
   - {fileID: 6711940482446352379, guid: 63a17b06fed45f54caab78556022ec22, type: 3}
   puntoDeSpawn: {fileID: 8976202796048906813}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &4719129598465890268
 GameObject:
   m_ObjectHideFlags: 0
@@ -788,11 +789,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
   prefabs:
   - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
+  - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
   - {fileID: 6711940482446352379, guid: 63a17b06fed45f54caab78556022ec22, type: 3}
   puntoDeSpawn: {fileID: 7062495114349281992}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &7711606756479284795
 GameObject:
   m_ObjectHideFlags: 0
@@ -840,10 +842,10 @@ MonoBehaviour:
   prefabs:
   - {fileID: 6711940482446352379, guid: 63a17b06fed45f54caab78556022ec22, type: 3}
   - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
-  - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
   puntoDeSpawn: {fileID: 2508933610983604972}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &7837060582523139466
 GameObject:
   m_ObjectHideFlags: 0

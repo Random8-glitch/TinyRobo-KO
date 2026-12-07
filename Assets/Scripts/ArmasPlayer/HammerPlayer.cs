@@ -42,6 +42,8 @@ public class HammerPlayer : MonoBehaviour
     [Header("Efecto de impacto")]
     [SerializeField] private ParticleSystem particulasImpacto;
 
+    [SerializeField] private ParticleSystem particulasImpactoSecundaria;
+
     private int enemyLayer;
     private GameObject enemigoDentro;
 
@@ -371,6 +373,7 @@ public class HammerPlayer : MonoBehaviour
 
         danoAplicado = true;
 
+        // Efectos de impacto visuales.
         ActivarParticulasImpacto();
 
         float danioFinal =
@@ -382,13 +385,6 @@ public class HammerPlayer : MonoBehaviour
         );
 
         stats.RecibirDanio(danioFinal);
-
-        // Efecto de impacto visual y sonido.
-        if (particulasImpacto != null)
-        {
-            particulasImpacto.transform.position = puntoImpacto.position;
-            particulasImpacto.Play();
-        }
 
         ReiniciarCarga();
     }
@@ -552,17 +548,24 @@ public class HammerPlayer : MonoBehaviour
 
     private void ActivarParticulasImpacto()
     {
-        if (particulasImpacto == null)
+        ReproducirParticulaImpacto(particulasImpacto);
+        ReproducirParticulaImpacto(particulasImpactoSecundaria);
+    }
+
+    private void ReproducirParticulaImpacto(
+        ParticleSystem particula)
+    {
+        if (particula == null || puntoImpacto == null)
             return;
 
-        particulasImpacto.transform.position =
+        particula.transform.position =
             puntoImpacto.position;
 
-        particulasImpacto.Stop(
+        particula.Stop(
             true,
             ParticleSystemStopBehavior.StopEmittingAndClear
         );
 
-        particulasImpacto.Play();
+        particula.Play();
     }
 }

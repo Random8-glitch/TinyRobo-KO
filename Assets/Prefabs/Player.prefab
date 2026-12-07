@@ -1873,6 +1873,13 @@ MonoBehaviour:
   staminaMaxima: 100
   consumoStamina: 25
   regeneracionStamina: 15
+  toleranciaRotacionX: 2
+  impulsoSaltoRotacion: 5
+  aumentoYParaVelocidadMinima: 5
+  velocidadPerdidaDuranteSubida: 2
+  velocidadGanadaPorUnidadDeBajada: 4
+  perdidaVelocidadExtraPorSegundo: 2
+  velocidadMaximaDuranteBajada: 14
 --- !u!33 &6248861747064425131
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -1985,7 +1992,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8815226836013115687}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dfb570d5ead0a8f408d5c5e4505de024, type: 3}
   m_Name: 

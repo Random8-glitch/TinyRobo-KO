@@ -889,7 +889,7 @@ GameObject:
   - component: {fileID: 706178421}
   - component: {fileID: 706178420}
   - component: {fileID: 706178419}
-  - component: {fileID: 706178418}
+  - component: {fileID: 706178422}
   m_Layer: 5
   m_Name: BotonMatch
   m_TagString: Untagged
@@ -917,20 +917,6 @@ RectTransform:
   m_AnchoredPosition: {x: 304.7, y: -97}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &706178418
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 706178416}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 46e79a72e937b4a49bc427630dc67678, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::jefeBoton
-  indiceJefe: 2
-  boton: {fileID: 706178419}
 --- !u!114 &706178419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -975,9 +961,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 706178418}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: jefeBoton, Assembly-CSharp
-        m_MethodName: CargarJefe
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1025,6 +1011,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 706178416}
   m_CullTransparentMesh: 1
+--- !u!114 &706178422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 706178416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb7a44169718c2a4b8a86772cac9be83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BotonJefe
+  indiceJefe: 1
+  boton: {fileID: 706178419}
 --- !u!1 &786417683
 GameObject:
   m_ObjectHideFlags: 0
@@ -1591,14 +1591,14 @@ GameObject:
   - component: {fileID: 1874519242}
   - component: {fileID: 1874519241}
   - component: {fileID: 1874519240}
-  - component: {fileID: 1874519239}
+  - component: {fileID: 1874519243}
   m_Layer: 5
   m_Name: BotonKira
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1874519238
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1619,20 +1619,6 @@ RectTransform:
   m_AnchoredPosition: {x: 304.7, y: -142}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1874519239
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1874519237}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 46e79a72e937b4a49bc427630dc67678, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::jefeBoton
-  indiceJefe: 1
-  boton: {fileID: 1874519240}
 --- !u!114 &1874519240
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1677,9 +1663,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1874519239}
+      - m_Target: {fileID: 706178422}
         m_TargetAssemblyTypeName: jefeBoton, Assembly-CSharp
-        m_MethodName: CargarJefe
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1727,6 +1713,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1874519237}
   m_CullTransparentMesh: 1
+--- !u!114 &1874519243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1874519237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb7a44169718c2a4b8a86772cac9be83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BotonJefe
+  indiceJefe: 0
+  boton: {fileID: 0}
 --- !u!1 &1913843890
 GameObject:
   m_ObjectHideFlags: 0
@@ -1928,9 +1928,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2056758277}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: jefeBoton, Assembly-CSharp
-        m_MethodName: CargarJefe
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2007,9 +2007,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 2056758271}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 46e79a72e937b4a49bc427630dc67678, type: 3}
+  m_Script: {fileID: 11500000, guid: cb7a44169718c2a4b8a86772cac9be83, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::jefeBoton
+  m_EditorClassIdentifier: Assembly-CSharp::BotonJefe
   indiceJefe: 0
   boton: {fileID: 2056758272}
 --- !u!1660057539 &9223372036854775807

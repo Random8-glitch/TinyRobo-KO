@@ -70,6 +70,19 @@ public class EnemyStats : MonoBehaviour
             if (TokenManager.Instance != null)
             {
                 TokenManager.Instance.AñadirTokenEnemigos();
+
+                Debug.Log(
+                    "EnemyStats: enemigo derrotado. " +
+                    "Token concedido. Total: " +
+                    TokenManager.Instance.CantidadTokenEnemigos
+                );
+            }
+            else
+            {
+                Debug.LogError(
+                    "EnemyStats: no existe un TokenManager activo. " +
+                    "No se pudo conceder el token."
+                );
             }
 
             Destroy(gameObject);

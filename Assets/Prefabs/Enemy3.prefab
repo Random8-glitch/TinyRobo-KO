@@ -105,6 +105,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
   vidaMax: 75
   vida: 75
+  "da\xF1oTeclaK": 10
   textoVida: {fileID: 0}
 --- !u!114 &4912905082214188682
 MonoBehaviour:
@@ -145,6 +146,13 @@ MonoBehaviour:
   desaceleracion: 0.5
   enemyPerception: {fileID: 0}
   distanciaEvitacionTrampa: 3
+  ruedaDelanteraIzquierda: {fileID: 0}
+  ruedaDelanteraDerecha: {fileID: 0}
+  ruedaTraseraIzquierda: {fileID: 0}
+  ruedaTraseraDerecha: {fileID: 0}
+  radioRueda: 0.35
+  multiplicadorGiroRueda: 1
+  sentidoGiroRueda: -1
 --- !u!114 &3975194450005319162
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -342,7 +350,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4791869729082528637}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dfb570d5ead0a8f408d5c5e4505de024, type: 3}
   m_Name: 

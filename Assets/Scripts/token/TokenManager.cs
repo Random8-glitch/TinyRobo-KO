@@ -37,6 +37,10 @@ public class TokenManager : MonoBehaviour
     private List<JefeDesbloqueable> jefes =
         new List<JefeDesbloqueable>();
 
+    [Header("Pruebas")]
+    [SerializeField] private bool modoPruebas;
+    [SerializeField, Min(1)] private int cantidadTokenPrueba = 1;
+
     public int CantidadTokenEnemigos
     {
         get { return tokenEnemigos.cantidad; }
@@ -70,6 +74,16 @@ public class TokenManager : MonoBehaviour
 
     public bool GastarTokenEnemigos(int cantidad)
     {
+        if (modoPruebas)
+        {
+            Debug.Log(
+                "TokenManager: modo pruebas activo. " +
+                "Los tokens no se gastarán."
+            );
+
+            return CantidadTokenEnemigos >= cantidad;
+        }
+
         bool seGastaronTokens = tokenEnemigos.Gastar(cantidad);
 
         if (seGastaronTokens)
@@ -112,9 +126,33 @@ public class TokenManager : MonoBehaviour
 
     private void Update()
     {
+        if (modoPruebas)
+        {
+            tokenEnemigos = new TokenEnemigos();
+            tokenEnemigos.Añadir(cantidadTokenPrueba);
+
+            TokensEnemigosCambiados?.Invoke(CantidadTokenEnemigos);
+
+            modoPruebas = false;
+        }
+
         if (Input.GetKeyDown(KeyCode.M))
         {
             AñadirTokenEnemigos();
         }
+    }
+
+    public void AñadirTokenDePrueba()
+    {
+        if (!modoPruebas)
+            return;
+
+        AñadirTokenEnemigos(cantidadTokenPrueba);
+
+        Debug.Log(
+            "TokenManager: se añadieron " +
+            cantidadTokenPrueba +
+            " token(s) de prueba."
+        );
     }
 }

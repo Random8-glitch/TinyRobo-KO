@@ -60,6 +60,7 @@ MonoBehaviour:
   danioMinimo: 5
   danioMaximo: 40
   tiempoCargaCompleta: 20
+  particulasImpacto: []
 --- !u!33 &7290749987907788066
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -93,7 +94,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 6034957751646507721, guid: 28f839a89b13eed4abf39fd049e56304, type: 3}
+  - {fileID: 2100000, guid: 205003b3b8788a84fbbd29e8e4ab4eaf, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

@@ -440,12 +440,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8a61580b7c80d94baab07c191a1a596, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
-  prefabs:
-  - {fileID: 6711940482446352379, guid: 63a17b06fed45f54caab78556022ec22, type: 3}
-  - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
+  prefabs: []
   puntoDeSpawn: {fileID: 6330525284842930409}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &894882728304189412
 GameObject:
   m_ObjectHideFlags: 0
@@ -754,11 +753,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8a61580b7c80d94baab07c191a1a596, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
-  prefabs:
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
+  prefabs: []
   puntoDeSpawn: {fileID: 5521207957518497134}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &4850445405505259848
 GameObject:
   m_ObjectHideFlags: 0
@@ -803,11 +802,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8a61580b7c80d94baab07c191a1a596, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
-  prefabs:
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
+  prefabs: []
   puntoDeSpawn: {fileID: 6233175911331935074}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &4961600408549956111
 GameObject:
   m_ObjectHideFlags: 0
@@ -1116,11 +1115,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8a61580b7c80d94baab07c191a1a596, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
-  prefabs:
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
+  prefabs: []
   puntoDeSpawn: {fileID: 7574865107370750109}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &5999573829132542103
 GameObject:
   m_ObjectHideFlags: 0
@@ -1165,12 +1164,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8a61580b7c80d94baab07c191a1a596, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
-  prefabs:
-  - {fileID: 6711940482446352379, guid: 63a17b06fed45f54caab78556022ec22, type: 3}
-  - {fileID: 6711940482446352379, guid: bd389cf6479097f4586691ef473f4827, type: 3}
+  prefabs: []
   puntoDeSpawn: {fileID: 4776360501613953908}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &6346318160547526424
 GameObject:
   m_ObjectHideFlags: 0
@@ -1215,11 +1213,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8a61580b7c80d94baab07c191a1a596, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
-  prefabs:
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
+  prefabs: []
   puntoDeSpawn: {fileID: 3788487234090891897}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
+  superficieNavegacion: {fileID: 0}
 --- !u!1 &6632282628264581643
 GameObject:
   m_ObjectHideFlags: 0

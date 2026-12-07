@@ -44,7 +44,7 @@ public class SawPlayer : MonoBehaviour
             Debug.LogWarning("SawPlayer: no se ha asignado Renderer para la sierra. Visual boost no estará disponible.");
 
         if (uiImage == null)
-            uiImage = FindObjectOfType<Image>();
+            uiImage = FindFirstObjectByType<Image>();
 
         if (uiImage != null)
             originalImageColor = uiImage.color;

@@ -35,6 +35,10 @@ public class AxePlayer : MonoBehaviour
     [SerializeField, Min(0f)] private float duracionAveria = 4f;
     [SerializeField, Min(0.01f)] private float intervaloAveria = 1f;
 
+    [Header("Efecto de impacto")]
+    [SerializeField] private ParticleSystem particulasImpacto;
+    [SerializeField] private ParticleSystem particulasImpactoSecundaria;
+
     private int enemyLayer;
     private GameObject enemigoDentro;
     private bool criticoActivo = false;
@@ -365,6 +369,9 @@ public class AxePlayer : MonoBehaviour
             return;
 
         danoAplicado = true;
+
+        ActivarParticulasImpacto();
+
         stats.RecibirDanio(danio);
 
         if (aplicarAveria)
@@ -522,5 +529,27 @@ public class AxePlayer : MonoBehaviour
             stats.RecibirDanio(danioAveria);
             tiempoTranscurrido += intervaloAveria;
         }
+    }
+
+    private void ActivarParticulasImpacto()
+    {
+        ReproducirParticulaImpacto(particulasImpacto);
+        ReproducirParticulaImpacto(particulasImpactoSecundaria);
+    }
+
+    private void ReproducirParticulaImpacto(
+        ParticleSystem particula)
+    {
+        if (particula == null || puntoImpacto == null)
+            return;
+
+        particula.transform.position = puntoImpacto.position;
+
+        particula.Stop(
+            true,
+            ParticleSystemStopBehavior.StopEmittingAndClear
+        );
+
+        particula.Play();
     }
 }

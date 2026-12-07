@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class SistemaDialogos : MonoBehaviour
 {
@@ -67,6 +68,9 @@ public class SistemaDialogos : MonoBehaviour
 
     [Tooltip("Duración del fade de personaje en segundos.")]
     [SerializeField, Min(0.01f)] private float duracionFadePersonaje = 0.5f;
+
+    [Header("Escena al finalizar")]
+    [SerializeField] private string escenaSiguiente;
 
     private bool jugadorCerca = false;
     private bool dialogoActivo = false;
@@ -314,6 +318,18 @@ public class SistemaDialogos : MonoBehaviour
         if (pausarJuegoDuranteDialogo)
         {
             Time.timeScale = escalaTiempoAnterior;
+        }
+
+        if (!string.IsNullOrWhiteSpace(escenaSiguiente))
+        {
+            SceneManager.LoadScene(escenaSiguiente);
+        }
+        else
+        {
+            Debug.LogWarning(
+                "SistemaDialogos: no se ha asignado una escena siguiente.",
+                this
+            );
         }
     }
 

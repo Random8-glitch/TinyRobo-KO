@@ -2031,12 +2031,11 @@ MonoBehaviour:
   - nombreJefe: Zack
     escenaJefe: ZackDialogo
     tokensNecesarios: 1
-  - nombreJefe: Kira
-    escenaJefe: PeleaKira
-    tokensNecesarios: 10
   - nombreJefe: Match
-    escenaJefe: PeleaMatch
-    tokensNecesarios: 3
+    escenaJefe: MatchDialogo
+    tokensNecesarios: 2
+  modoPruebas: 1
+  cantidadTokenPrueba: 2
 --- !u!4 &1243053330
 Transform:
   m_ObjectHideFlags: 0

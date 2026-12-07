@@ -41,6 +41,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Tienda.unity
     guid: 3fc413a8104ea0141a4028849aebc8ee
+  - enabled: 1
+    path: Assets/Scenes/ZackPelea.unity
+    guid: 89fd16ad88ebdfb448e42edcff3e2093
+  - enabled: 1
+    path: Assets/Scenes/ZackDialogo.unity
+    guid: 7743e96ce8afa2547a05b58ad7e02985
+  - enabled: 1
+    path: Assets/Scenes/MatchDialogo.unity
+    guid: 42311e5926fb5c2478745d2a3d7e92d4
+  - enabled: 1
+    path: Assets/Scenes/MatchPelea.unity
+    guid: dbb0ba08fe928f6458a8ad21172e6c01
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
   m_UseUCBPForAssetBundles: 0

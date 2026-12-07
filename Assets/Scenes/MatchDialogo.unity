@@ -1475,6 +1475,7 @@ MonoBehaviour:
   intensidadAgitacion: 8
   duracionAgitacion: 0.35
   duracionFadePersonaje: 3
+  escenaSiguiente: MatchPelea
 --- !u!1 &2134353063
 GameObject:
   m_ObjectHideFlags: 0
