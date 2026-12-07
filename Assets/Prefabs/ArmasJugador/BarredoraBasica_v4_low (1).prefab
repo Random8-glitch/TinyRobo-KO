@@ -600,8 +600,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 344fb46735f649444a659a234b7713d2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SweeperPlayer
-  danioBase: 3
-  distanciaEmpuje: 6
+  danioBase: 5
+  distanciaEmpuje: 2
   duracionEmpuje: 0.25
 --- !u!65 &9166032736927988716
 BoxCollider:

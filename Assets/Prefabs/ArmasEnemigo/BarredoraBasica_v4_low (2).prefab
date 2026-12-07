@@ -1139,8 +1139,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f894e7303f7902c438958510683eafa3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SweeperEnemy
-  danioBase: 3
-  distanciaEmpuje: 6
+  danioBase: 5
+  distanciaEmpuje: 2
   duracionEmpuje: 0.25
 --- !u!65 &7310389540253787208
 BoxCollider:

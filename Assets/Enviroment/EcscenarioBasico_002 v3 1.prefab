@@ -841,7 +841,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PrefabSpawner
   prefabs:
   - {fileID: 6711940482446352379, guid: 63a17b06fed45f54caab78556022ec22, type: 3}
-  - {fileID: 3886439086373466327, guid: e70f52b43ac2dbd46bca72abe53bec0c, type: 3}
   puntoDeSpawn: {fileID: 2508933610983604972}
   aparecerAlIniciar: 1
   usarRotacionDelPunto: 1
